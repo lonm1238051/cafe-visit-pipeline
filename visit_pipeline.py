@@ -129,7 +129,7 @@ for key, b in bins.items():
                 print(f"[DRY RUN] 적재 예정: {key[0]} {key[1]} 메뉴 {len(b['메뉴들'])}개")
                 continue
             result = conn.execute(visit_sql, visit)
-            visit_id = result.lastrowid  	#후보 1
+  
             visit_id = result.lastrowid
             for m in b['메뉴들']:
                 menu = dict(zip(EXPECTED_HEADER[13:], m))
